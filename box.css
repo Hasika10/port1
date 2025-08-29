@@ -1,0 +1,22 @@
+.box{
+    height: 200px;
+    /* width: 200px; */
+    background-color: rgb(134, 236, 240);
+}
+.red{
+    background-color: rgb(251, 97, 197);
+}
+.container{
+    display: flex;
+    /* height: 100vh; */
+
+    /* justify-content: space-between; */
+      
+    /* align-items: end; */
+    gap: 10px;
+    display: grid;
+    /* grid-template-columns: 50% 25% 25%; */
+    /* grid-template-columns: 2fr 2fr 1fr 1fr; */
+    grid-template-columns: 
+    repeat(4,2fr);
+}

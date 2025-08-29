@@ -1,0 +1,27 @@
+.edu{
+    margin-top: 70px;
+    background-color: rgb(193, 153, 230);
+    border: 1px solid;
+    padding: 10px;
+    height: 300px;
+    width: 300px;
+    
+}
+.eg{
+    margin-top: 60px;
+    background-color: rgb(213, 221, 229);
+    border: 1px solid;
+    padding: 10px ;
+    height: 200px;
+    width: 200px;
+    
+    
+    
+}
+
+.cont{
+    display:flex;
+
+    gap: 20px;
+    padding: 20px;
+}
